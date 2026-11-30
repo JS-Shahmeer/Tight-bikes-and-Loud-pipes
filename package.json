@@ -1,0 +1,12 @@
+{
+  "name": "tight-bikes-and-loud-pipes",
+  "private": true,
+  "workspaces": [
+    "apps/mobile",
+    "packages/*"
+  ],
+  "scripts": {
+    "mobile": "npm --workspace mobile run start",
+    "typecheck": "npm --workspace mobile run typecheck"
+  }
+}

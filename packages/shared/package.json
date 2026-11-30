@@ -1,0 +1,8 @@
+{
+  "name": "@tblp/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Domain types and helpers shared by the mobile app and the API.",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}
