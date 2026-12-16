@@ -17,3 +17,5 @@ export * from './SegmentedControl';
 export * from './SocialButton';
 export * from './Ticket';
 export * from './Toast';
+export * from './Chip';
+export * from './TabScreenHeader';

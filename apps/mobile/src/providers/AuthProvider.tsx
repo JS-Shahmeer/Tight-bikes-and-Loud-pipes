@@ -78,4 +78,4 @@ export function useAuth() {
 }
 
 /** Home route for the active mode. */
-export const homeFor = (role: Role) => (role === 'rider' ? '/(rider)/(tabs)/home' : '/(passenger)/(tabs)/home');
+export const homeFor = (role: Role) => (role === 'rider' ? '/(rider)/(tabs)/dashboard' : '/(passenger)/(tabs)/home');
