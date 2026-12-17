@@ -31,3 +31,12 @@ jobs:
       - run: npm --workspace api run typecheck
       - run: npm --workspace api test
       - run: npm --workspace api run build
+      - name: Boot the built server
+        working-directory: apps/api
+        env:
+          DATABASE_URL: postgres://postgres:postgres@127.0.0.1:5432/tblp_test
+          PORT: "3000"
+        run: |
+          node dist/main.js > /tmp/api.log 2>&1 &
+          for i in $(seq 1 20); do curl -sf localhost:3000/health && exit 0; sleep 1; done
+          cat /tmp/api.log; exit 1
