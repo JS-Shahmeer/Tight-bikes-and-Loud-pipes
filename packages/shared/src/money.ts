@@ -19,3 +19,13 @@ export function money(amount: number): string {
 export function riderNet(gross: number): number {
   return Math.round(gross * (1 - PLATFORM_COMMISSION) * 100) / 100;
 }
+
+/** Hourly booking fare in cents: rider's rate × estimated hours. */
+export function fareCents(hourlyRateCents: number, hours: number): number {
+  return Math.round(hourlyRateCents * hours);
+}
+
+/** Platform's cut of a fare, in cents. Tips are not commissioned. */
+export function commissionCents(fare: number): number {
+  return Math.round(fare * PLATFORM_COMMISSION);
+}

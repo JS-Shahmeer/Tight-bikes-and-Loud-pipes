@@ -3,10 +3,13 @@
   "private": true,
   "workspaces": [
     "apps/mobile",
+    "apps/api",
     "packages/*"
   ],
   "scripts": {
     "mobile": "npm --workspace mobile run start",
-    "typecheck": "npm --workspace mobile run typecheck"
+    "api": "npm --workspace api run dev",
+    "typecheck": "npm --workspace mobile run typecheck && npm --workspace api run typecheck",
+    "test:api": "npm --workspace api run test"
   }
 }
